@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kalishsheferaw.github.io/portfolio/sitemap.xml

@@ -1,0 +1,20 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Logs and local tooling
+*.log
+npm-debug.log*
+node_modules/
+.env
+.env.local
+
+# Local preview output
+_site/
+.cache/

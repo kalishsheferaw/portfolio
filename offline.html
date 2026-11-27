@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>You are offline | Kalish Shiferaw</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#071a20">
+<link rel="icon" href="/portfolio/assets/img/favicon.svg" type="image/svg+xml">
+<style>
+  :root{--bg:#eaf3f2;--surface:#fff;--ink:#0a2a33;--ink-2:#46636d;--line:#cfe0df;--accent:#0f766e;--accent-2:#1d4ed8}
+  @media (prefers-color-scheme:dark){:root{--bg:#071a20;--surface:#0e2831;--ink:#e9f4f3;--ink-2:#a8c4c8;--line:#1d3d47;--accent:#5eead4;--accent-2:#7dd3fc}}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:grid;place-items:center;padding:1.5rem;background:radial-gradient(900px 480px at 85% -10%,rgba(15,118,110,.16),transparent 60%),var(--bg);color:var(--ink);font:400 1.0625rem/1.65 Georgia,"Palatino Linotype",serif;text-align:center}
+  .card{max-width:32rem;display:grid;justify-items:center;gap:.4rem}
+  .mark{display:grid;place-items:center;width:3.2rem;height:3.2rem;border-radius:14px;background:linear-gradient(145deg,var(--ink),#13414d 60%,var(--accent) 140%);color:#eaf3f2;font:750 1.1rem/1 "Avenir Next","Segoe UI",system-ui,sans-serif;letter-spacing:-.04em;margin-bottom:.8rem}
+  .dot{width:.6rem;height:.6rem;border-radius:50%;background:#f59e0b;box-shadow:0 0 0 5px rgba(245,158,11,.16)}
+  .eyebrow{display:inline-flex;align-items:center;gap:.55rem;font:700 .74rem/1 "Avenir Next","Segoe UI",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:.2rem 0 .6rem}
+  h1{font:750 clamp(1.8rem,4.6vw,2.6rem)/1.05 "Avenir Next","Segoe UI",system-ui,sans-serif;letter-spacing:-.04em;margin:0 0 .7rem}
+  p{margin:0 0 1.4rem;color:var(--ink-2);max-width:42ch}
+  .actions{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center}
+  a{display:inline-flex;align-items:center;gap:.45rem;padding:.75rem 1.05rem;border-radius:10px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);font:650 .92rem/1 "Avenir Next","Segoe UI",system-ui,sans-serif;text-decoration:none}
+  a.ghost{background:transparent;color:var(--ink)}
+  a:hover{transform:translateY(-1px)}
+  small{display:block;margin-top:1.6rem;font:500 .76rem/1.4 "Avenir Next","Segoe UI",system-ui,sans-serif;color:var(--ink-2)}
+</style>
+</head>
+<body>
+  <main class="card">
+    <span class="mark" aria-hidden="true">KS</span>
+    <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Offline</p>
+    <h1>You are offline.</h1>
+    <p>This page is not cached yet, so it needs a connection. The pages you have already visited should still open.</p>
+    <div class="actions">
+      <a href="/portfolio/">Try the portfolio again</a>
+      <a class="ghost" href="https://www.linkedin.com/in/kalishshiferawdataanalist/" rel="noopener" target="_blank">LinkedIn</a>
+    </div>
+    <small>Kalish Shiferaw · Data analyst &amp; Power BI developer · Dallas, TX</small>
+  </main>
+</body>
+</html>
