@@ -613,7 +613,8 @@
       list.push(
         { group: "Credentials", label: "Verify Data Analytics badge", hint: "Credly", icon: "check", keywords: "colaberry data analytics", run: function () { external(SITE.credlyData); } },
         { group: "Credentials", label: "Verify Power BI badge", hint: "Credly", icon: "check", keywords: "colaberry power bi", run: function () { external(SITE.credlyPowerBI); } },
-        { group: "Credentials", label: "Verify AI Fundamentals certificate", hint: "Coursera", icon: "check", keywords: "google ai coursera", run: function () { external(SITE.courseraAI); } }
+        { group: "Credentials", label: "Verify AI Fundamentals certificate", hint: "Coursera", icon: "check", keywords: "google ai coursera", run: function () { external(SITE.courseraAI); } },
+        { group: "Credentials", label: "Introduction to Data Analytics certificate", hint: "Colaberry", icon: "award", keywords: "colaberry introduction data analytics certificate texas workforce completion", run: function () { go(pageLink("#cert-intro-data-analytics")); } }
       );
     }
     if (SITE.cv) list.push({ group: "Actions", label: "Download CV", hint: "PDF", icon: "download", keywords: "resume pdf", run: function () { window.location.href = resolvePath(SITE.cv); } });

@@ -5,7 +5,7 @@
    Bump CACHE_VERSION when you change the shell files.
    ========================================================== */
 
-var CACHE_VERSION = "ks-v5";
+var CACHE_VERSION = "ks-v6";
 var SHELL_CACHE = CACHE_VERSION + "-shell";
 var ASSET_CACHE = CACHE_VERSION + "-assets";
 
@@ -28,6 +28,7 @@ var SHELL = [
   "./assets/img/kalish.webp",
   "./assets/img/badge-data-analytics.webp",
   "./assets/img/badge-power-bi.webp",
+  "./assets/img/cert-colaberry-intro-data-analytics.webp",
   "./assets/img/cert-google-ai-fundamentals.webp",
   "./assets/img/cert-linkedin-powerbi-dataviz.webp",
   "./assets/img/cert-linkedin-powerbi-ai.webp",
